@@ -11,7 +11,7 @@
 
 Most mistakes come from acting on incomplete understanding. A user says "I need a dashboard" and the agent builds the wrong charts. A user says "find me a good book" and the agent doesn't know the genre, budget, or purpose.
 
-**Brief** forces a structured pause — a brief interview — before any execution. It asks **one question at a time**, building context progressively. The result is a `context.md` file that captures shared understanding and serves as the north star for execution.
+**Brief** forces a structured pause: a brief interview before any execution. It asks **one question at a time**, building context progressively. The result is a `context.md` file that captures shared understanding and serves as the north star for execution.
 
 ## Features
 
@@ -68,11 +68,14 @@ The skill will then:
 
 1. Ask how detailed you want the interview to be
 2. Ask **one question at a time** (Goal → Scope → Constraints → Success Criteria → Timeline → Dependencies → Stakeholders → Risks, as applicable)
-3. Progressively build `context.md`
+3. Progressively build `context.md` after every answer so it doesnt forget your answers.
 4. Present it for your confirmation
 5. Execute using `context.md` as the guide
 
 You can say `skip`, `back`, or `done` at any point mid-interview.
+`skip` = skip the last question asked
+`back` = go back to the second to last question asked.
+`done` = end interview.
 
 ## How it works
 
