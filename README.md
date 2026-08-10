@@ -15,11 +15,11 @@ Most mistakes come from acting on incomplete understanding. A user says "I need 
 
 ## Features
 
-- 🗣️ **One question at a time** — natural, conversational interviews, not forms
-- 🧭 **Adaptive categories** — Goal, Scope, Constraints, Success Criteria, Timeline, Dependencies, Stakeholders, Risks (only the ones that matter)
-- 📝 **Progressive `context.md`** — updated after every answer, acts as the execution guide
-- ⏭️ **Mid-interview commands** — `skip`, `back`, `done`
-- 🪶 **Zero dependencies** — works in any environment, any agent
+- **One question at a time** — natural, conversational interviews, not forms
+- **Adaptive categories** — Goal, Scope, Constraints, Success Criteria, Timeline, Dependencies, Stakeholders, Risks (only the ones that matter)
+- **Progressive `context.md`** — updated after every answer, acts as the execution guide
+- **Mid-interview commands** — `skip`, `back`, `done`
+- **Zero dependencies** — works in any environment, any agent
 
 ## Installation
 
