@@ -9,7 +9,7 @@
 
 ## What is it?
 
-Most mistakes come from acting on incomplete understanding. A user says "I need a dashboard" and the agent builds the wrong charts. A user says "find me a good book" and the agent doesn't know the genre, budget, or purpose.
+Most mistakes and wasted tokens come from acting on incomplete understanding. A user says "I need a dashboard" and the agent builds the wrong charts. A user says "find me a good book" and the agent doesn't know the genre, budget, or purpose.
 
 **Brief** forces a structured pause: a brief interview before any execution. It asks **one question at a time**, building context progressively. The result is a `context.md` file that captures shared understanding and serves as the north star for execution.
 
